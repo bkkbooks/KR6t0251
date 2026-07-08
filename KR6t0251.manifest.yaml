@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0251/v1
+canonical_location: https://kanripo.org/bkk/KR6t0251/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0251_001.yaml, hash: 'sha256:b1379bdcfb71b8224e539c86c017617badc064cfa4d596eb8b5630222629f225'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0251_001.markers.yaml, hash: 'sha256:bc528df8fa097b31de4132e6665bd97a7fe87b1e1ecf2bb2c99ef1b079840cc1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5189
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0251_T_001-0023a16.h.1
+    span:
+    - body
+    - 0
+    - 5189
+  label: 三聖開山慧日第二世寶覺禪
+  type: section
+  level: 2
+metadata:
+  title: 寶覺禪師語録
+  identifiers:
+    krp: KR6t0251
+    canon: T
+    vol: '80'
+    'no': '2545'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0251.xml
+  edition:
+    short: bkk
+hash: sha256:32a8184226addf07136f13f6539c7beb112b2f7495ecf77c12e1a4b803011dbe
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
